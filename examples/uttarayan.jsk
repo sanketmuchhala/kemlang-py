@@ -1,0 +1,19 @@
+kem bhai
+aa dori che 13
+aa aadu che 1
+aa unchai che 1
+
+farvu {
+  unchai che 1
+  farvu {
+    jo aadu * aadu + unchai * unchai == dori * dori {
+      bhai bol "aadu antar (m):"
+      bhai bol aadu
+      bhai bol "haath thi unchai (m):"
+      bhai bol unchai
+    }
+    unchai che unchai + 1
+  } jya sudhi unchai < dori
+  aadu che aadu + 1
+} jya sudhi aadu < dori
+aavjo bhai
